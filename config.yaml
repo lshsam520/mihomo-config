@@ -318,21 +318,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: HK-07
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
-    short-id: 3f5079f57e81ab41
-  server: 213.110.70.181
-  servername: addons.mozilla.org
-  tls: true
-  type: vless
-  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
-  x-toolall-mihomo: true
-- name: HK-08
+- name: HK-07
   type: vmess
   server: 87.83.171.8
   port: 1270
@@ -342,7 +328,7 @@ proxies:
   network: tcp
   tls: true
   servername: xmfhlpy.com
-- name: HK-09
+- name: HK-08
   type: vmess
   server: 151.247.44.6
   port: 11371
@@ -352,6 +338,13 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: HK-09
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
 - cipher: aes-256-gcm
   name: SG-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -441,17 +434,6 @@ proxies:
   sni: faithful-lemming.otter826.click
   skip-cert-verify: true
 - name: SG-13
-  type: vless
-  server: 213.35.126.38
-  port: 443
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  encryption: none
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 213.35.126.38
-- name: SG-14
   type: vmess
   server: 158.173.142.208
   port: 1270
@@ -461,6 +443,13 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- name: SG-14
+  type: ss
+  server: 164.37.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: UK-01
   server: 172.99.190.13
   port: 19999
@@ -477,46 +466,40 @@ proxies:
   name: UK-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.190.64
-  type: ss
-- cipher: aes-256-gcm
-  name: UK-04
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 172.99.190.149
   type: ss
 - cipher: aes-128-gcm
-  name: UK-05
+  name: UK-04
   password: shadowsocks
   port: 443
   server: 141.98.101.181
   type: ss
 - cipher: aes-256-gcm
-  name: UK-06
+  name: UK-05
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.114.120.221
   type: ss
 - cipher: aes-256-gcm
-  name: UK-07
+  name: UK-06
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.206.9
   type: ss
-- name: UK-08
+- name: UK-07
   port: 4443
   server: 57.129.131.200
   tls: false
   type: vless
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - cipher: aes-256-gcm
-  name: UK-09
+  name: UK-08
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.201.129
   type: ss
 - client-fingerprint: chrome
-  name: UK-10
+  name: UK-09
   network: ws
   port: 7443
   server: 201.24.113.15
@@ -529,6 +512,12 @@ proxies:
     headers:
       Host: rockdash113.argonaft2.online
     path: /api
+- cipher: aes-256-gcm
+  name: UK-10
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.22
+  type: ss
 - name: US-01
   type: ss
   server: 167.88.61.6
@@ -557,33 +546,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- client-fingerprint: firefox
-  name: US-05
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 151.101.1.242
-  servername: anecdotal-part.video-streams.org
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  ws-opts:
-    headers:
-      Host: anecdotal-part.video-streams.org
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.63 Safari/537.36
-    path: /ws
-  x-toolall-mihomo: true
-  xudp: true
-- name: US-06
+- name: US-05
   type: ss
   server: 173.244.56.6
   port: 443
   cipher: aes-128-gcm
   password: shadowsocks
   udp: true
-- name: US-07
+- name: US-06
   type: ss
   server: 23.157.40.85
   port: 19999
@@ -595,7 +565,7 @@ proxies:
   - http/1.1
   client-fingerprint: unsafe
   encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
-  name: US-08
+  name: US-07
   network: xhttp
   port: 443
   server: 188.114.99.0
@@ -608,16 +578,23 @@ proxies:
     host: usir.vgs.net.tr
     mode: auto
     path: /requestdatasources
-- name: US-09
+- name: US-08
   type: ss
   server: 76.9.109.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: US-10
+- name: US-09
   type: ss
   server: 79.110.54.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US-10
+  type: ss
+  server: 158.173.4.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
