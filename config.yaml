@@ -87,19 +87,12 @@ rules:
 - MATCH,PROXY
 proxies:
 - name: 日本-01
-  port: 443
-  server: fan.571589.xyz
-  skip-cert-verify: true
-  sni: fan.571589.xyz
-  tls: true
-  type: http
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
 - name: 日本-02
-  port: 443
-  server: 18.182.134.122
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 日本-03
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: jpgmo102-cdn-route.couldflare-cdn.com
@@ -107,150 +100,31 @@ proxies:
   tls: true
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 日本-04
-  type: http
-  server: jpgmo101-cdn-route.couldflare-cdn.com
-  port: 443
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-  password: exaxgqkKkd0TAMrCxeonWg==
-  tls: true
-  sni: jpgmo101-cdn-route.couldflare-cdn.com
-  skip-cert-verify: true
-- name: 日本-05
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  type: socks5
-  username: paZFN3JA
-- name: 日本-06
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  type: socks5
-  username: paZFN3JA
 - name: 韩国-01
   port: 1080
   server: 183.106.215.208
   type: socks5
 - name: 香港-01
-  password: '6666'
-  port: 6666
-  server: 8.210.157.145
-  type: socks5
-  username: '6666'
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 香港-02
-  network: ws
-  port: 443
-  server: tool.toolfable.com
-  servername: tool.toolfable.com
-  tls: true
-  type: vless
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
-  ws-opts:
-    headers:
-      Host: tool.toolfable.com
-    path: /70079ed6b1a3
-- name: 香港-03
   password: pLBgZ2mOWDopvTI6CUWu5ZkI
   port: 31003
   server: 2.26.204.46
   skip-cert-verify: true
   type: socks5
   username: socks
+- name: 香港-02
+  password: '6666'
+  port: 6666
+  server: 8.210.157.145
+  type: socks5
+  username: '6666'
 - name: 新加坡-01
-  port: 443
-  server: 154.26.138.244
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 新加坡-02
-  port: 443
-  server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 新加坡-03
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 新加坡-04
-  port: 443
-  server: 185.250.38.135
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 新加坡-05
-  type: http
-  server: 154.26.138.157
-  port: 443
-  tls: true
-  sni: 154.26.138.157
-  skip-cert-verify: true
-- name: 新加坡-06
-  password: ''
-  port: 9443
-  server: 149.88.99.209
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 新加坡-07
-  port: 443
-  server: 154.26.139.27
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 新加坡-08
-  port: 443
-  server: 154.26.138.248
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 新加坡-09
   port: 443
   server: 154.26.138.240
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 新加坡-10
-  password: c0a34a
-  port: 62000
-  server: 66.80.2.252
-  type: socks5
-  username: usereb7d
-- name: 新加坡-11
-  type: http
-  server: 154.26.138.233
-  port: 443
-  tls: true
-  sni: 154.26.138.233
-  skip-cert-verify: true
-- name: 新加坡-12
-  port: 443
-  server: 154.26.139.29
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 新加坡-13
+- name: 新加坡-02
   port: 443
   server: 154.26.139.24
   skip-cert-verify: true
@@ -258,20 +132,6 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 新加坡-14
-  port: 443
-  server: 194.233.73.140
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- port: 443
-  server: 154.26.139.7
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: 新加坡-15
 - name: 泰国-01
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000
@@ -286,28 +146,12 @@ proxies:
   server: 103.184.113.236
   type: socks5
   username: qT46DZLv
-- client-fingerprint: chrome
-  name: 英国-01
-  network: ws
-  port: 7443
-  server: 201.24.113.15
-  servername: rockdash113.argonaft2.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  ws-opts:
-    headers:
-      Host: rockdash113.argonaft2.online
-    path: /api
-- name: 英国-02
-  password: e4b72b531a2d10900519
-  port: 443
-  server: 206.189.118.214
-  skip-cert-verify: true
-  tls: true
+- server: 77.221.136.60
+  port: 8443
   type: http
-  username: testuser1
+  tls: true
+  skip-cert-verify: true
+  name: 英国-01
 - server: 85.190.233.247
   port: 443
   type: vless
@@ -325,20 +169,7 @@ proxies:
     path: /e@SoonTeam
     host: www.speedtest.net
     mode: auto
-  name: 英国-03
-- password: freeuser1
-  port: 9251
-  server: ma1-gb.freeconnect.link
-  tls: true
-  type: http
-  username: freeuser1
-  name: 英国-04
-- server: 77.221.136.60
-  port: 8443
-  type: http
-  tls: true
-  skip-cert-verify: true
-  name: 英国-05
+  name: 英国-02
 - name: 荷兰-01
   password: e4b72b531a2d10900519
   port: 443
@@ -358,38 +189,6 @@ proxies:
   username: ''
   x-toolall-mihomo: true
 - name: 罗马尼亚-01
-  password: null
-  port: 9002
-  server: 193.176.84.36
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-  x-toolall-mihomo: true
-- name: 罗马尼亚-02
-  password: None
-  port: 9002
-  server: 193.176.84.26
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 罗马尼亚-03
-  port: 9002
-  server: 193.176.84.18
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 罗马尼亚-04
-  port: 9002
-  server: 193.176.84.27
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: true
-  type: http
-- name: 罗马尼亚-05
   password: None
   port: 9002
   server: 193.176.84.23
@@ -398,6 +197,13 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
+- name: 罗马尼亚-02
+  port: 9002
+  server: 193.176.84.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - client-fingerprint: chrome
   name: 波兰-01
   network: xhttp
@@ -413,15 +219,6 @@ proxies:
     mode: auto
     path: /assets/stream-7e92c4/
 - name: 美国-01
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 美国-02
   password: null
   port: 9002
   server: 138.199.35.206
@@ -432,166 +229,13 @@ proxies:
   udp: true
   username: null
   x-toolall-mihomo: true
-- name: 美国-03
-  server: 172.64.68.89
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: 美国-04
-  password: null
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-- name: 美国-05
-  password: None
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-  username: null
-  x-toolall-mihomo: true
-- name: 美国-06
-  password: None
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  sub_tag: Z001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 美国-07
-  password: null
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-- name: 美国-08
-  port: 9002
-  server: 138.199.35.204
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国-09
-  password: null
-  port: 9002
-  server: 138.199.35.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-  x-toolall-mihomo: true
-- name: 美国-10
+- name: 美国-02
   password: None
   port: 9002
   server: 138.199.35.196
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- name: 美国-11
-  password: null
-  port: 9002
-  server: 138.199.35.214
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-- name: 美国-12
-  port: 9002
-  server: 138.199.35.213
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 美国-13
-  password: null
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: null
-- name: 美国-14
-  server: 172.64.69.89
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: 美国-15
-  port: 443
-  server: 68.235.56.59
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- password: freeuser1
-  port: 9251
-  server: dl1-us.freeconnect.link
-  tls: true
-  type: http
-  username: freeuser1
-  name: 美国-16
-- type: vless
-  server: 195.211.96.208
-  port: 443
-  uuid: bf52369e-108b-424a-b8fb-d6fd92bfd50f
-  network: tcp
-  flow: xtls-rprx-vision
-  servername: usa6.alpaca-community.com
-  client-fingerprint: firefox
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: LsbkcJqc1hp5C-k5oaXjKFpE2_OmtbJOOvgpsq8gSH4
-  name: 美国-17
-- name: 美国-18
-  password: ''
-  port: 443
-  server: 3.224.225.34
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 美国-19
-  server: 149.102.227.91
-  port: 9443
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: 美国-20
-  server: 62.146.230.40
-  port: 443
-  type: vless
-  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
-    short-id: 3da6a1221cab7b2f
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
   udp: true
 proxy-groups:
 - name: PROXY
@@ -604,64 +248,22 @@ proxy-groups:
   proxies:
   - 日本-01
   - 日本-02
-  - 日本-03
-  - 日本-04
-  - 日本-05
-  - 日本-06
   - 韩国-01
   - 香港-01
   - 香港-02
-  - 香港-03
   - 新加坡-01
   - 新加坡-02
-  - 新加坡-03
-  - 新加坡-04
-  - 新加坡-05
-  - 新加坡-06
-  - 新加坡-07
-  - 新加坡-08
-  - 新加坡-09
-  - 新加坡-10
-  - 新加坡-11
-  - 新加坡-12
-  - 新加坡-13
-  - 新加坡-14
-  - 新加坡-15
   - 泰国-01
   - 越南-01
   - 英国-01
   - 英国-02
-  - 英国-03
-  - 英国-04
-  - 英国-05
   - 荷兰-01
   - 荷兰-02
   - 罗马尼亚-01
   - 罗马尼亚-02
-  - 罗马尼亚-03
-  - 罗马尼亚-04
-  - 罗马尼亚-05
   - 波兰-01
   - 美国-01
   - 美国-02
-  - 美国-03
-  - 美国-04
-  - 美国-05
-  - 美国-06
-  - 美国-07
-  - 美国-08
-  - 美国-09
-  - 美国-10
-  - 美国-11
-  - 美国-12
-  - 美国-13
-  - 美国-14
-  - 美国-15
-  - 美国-16
-  - 美国-17
-  - 美国-18
-  - 美国-19
-  - 美国-20
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
