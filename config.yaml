@@ -77,13 +77,29 @@ rule-providers:
     interval: 86400
     url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/cncidr.txt
     path: ./ruleset/cncidr.txt
+  antiad:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: https://yfamilys.com/rule/AntiAD.rule
+    path: ./ruleset/antiad.yaml
+  ai:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: https://yfamilys.com/rule/ai.rule
+    path: ./ruleset/ai.yaml
 rules:
+- RULE-SET,antiad,REJECT
 - DOMAIN-SUFFIX,local,DIRECT
 - RULE-SET,private,DIRECT
 - RULE-SET,lancidr,DIRECT,no-resolve
 - RULE-SET,direct,DIRECT
 - RULE-SET,cncidr,DIRECT
 - GEOIP,CN,DIRECT
+- RULE-SET,ai,人工智能
 - DOMAIN-SUFFIX,netflix.com,流媒体
 - DOMAIN-SUFFIX,nflxvideo.net,流媒体
 - DOMAIN-SUFFIX,nflximg.net,流媒体
@@ -455,6 +471,29 @@ proxy-groups:
   - 意大利-01
   - 墨西哥-01
   - 墨西哥-02
+- name: 人工智能
+  type: select
+  proxies:
+  - 美国组
+  - 全球自动
+  - 极速自动
+  - 亚太地区
+  - 欧美地区
+  - 日本组
+  - 香港组
+  - 新加坡组
+  - 泰国组
+  - 越南组
+  - 印度尼西亚组
+  - 英国组
+  - 荷兰组
+  - 德国组
+  - 罗马尼亚组
+  - 美国组
+  - 加拿大组
+  - 爱沙尼亚组
+  - 意大利组
+  - 墨西哥组
 - name: 国内直连
   type: select
   proxies:
