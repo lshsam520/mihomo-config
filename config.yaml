@@ -1,5 +1,5 @@
 # Mihomo config (public version, no WARP/private key)
-# 27 tested nodes (top-2 per country), url-test. CN traffic direct, rest via PROXY.
+# 27 tested nodes (top-2 per country), url-test. CN traffic direct, rest via 代理选择.
 # Cloud-tested 2027-01-01; local latency per client. Free public nodes, use at own risk.
 mixed-port: 7890
 allow-lan: false
@@ -97,7 +97,7 @@ rules:
 - DOMAIN-SUFFIX,youtube.com,流媒体
 - DOMAIN-SUFFIX,googlevideo.com,流媒体
 - DOMAIN-SUFFIX,ytimg.com,流媒体
-- MATCH,PROXY
+- MATCH,代理选择
 proxies:
 - name: 日本-01
   port: 443
@@ -313,7 +313,7 @@ proxies:
   type: socks5
   username: Tek2x6av
 proxy-groups:
-- name: PROXY
+- name: 代理选择
   type: select
   proxies:
   - 全球自动
