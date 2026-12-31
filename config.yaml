@@ -82,7 +82,7 @@ rule-providers:
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://yfamilys.com/rule/AntiAD.rule
+    url: https://yfamilys.com/rule/ADLite.rule
     path: ./ruleset/antiad.yaml
   ai:
     type: http
