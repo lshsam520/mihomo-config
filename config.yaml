@@ -317,6 +317,21 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
+  - 日本组
+  - 香港组
+  - 新加坡组
+  - 泰国组
+  - 越南组
+  - 印度尼西亚组
+  - 英国组
+  - 荷兰组
+  - 德国组
+  - 罗马尼亚组
+  - 美国组
+  - 加拿大组
+  - 爱沙尼亚组
+  - 意大利组
+  - 墨西哥组
   - DIRECT
 - name: AUTO
   type: url-test
@@ -357,6 +372,21 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
+  - 日本组
+  - 香港组
+  - 新加坡组
+  - 泰国组
+  - 越南组
+  - 印度尼西亚组
+  - 英国组
+  - 荷兰组
+  - 德国组
+  - 罗马尼亚组
+  - 美国组
+  - 加拿大组
+  - 爱沙尼亚组
+  - 意大利组
+  - 墨西哥组
   - 日本-01
   - 日本-02
   - 香港-01
@@ -384,3 +414,150 @@ proxy-groups:
   - 意大利-01
   - 墨西哥-01
   - 墨西哥-02
+- name: 日本组
+  type: url-test
+  proxies:
+  - 日本-01
+  - 日本-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 香港组
+  type: url-test
+  proxies:
+  - 香港-01
+  - 香港-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 新加坡组
+  type: url-test
+  proxies:
+  - 新加坡-01
+  - 新加坡-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 泰国组
+  type: url-test
+  proxies:
+  - 泰国-01
+  - 泰国-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 越南组
+  type: url-test
+  proxies:
+  - 越南-01
+  - 越南-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 印度尼西亚组
+  type: url-test
+  proxies:
+  - 印度尼西亚-01
+  - 印度尼西亚-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 英国组
+  type: url-test
+  proxies:
+  - 英国-01
+  - 英国-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 荷兰组
+  type: url-test
+  proxies:
+  - 荷兰-01
+  - 荷兰-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 德国组
+  type: url-test
+  proxies:
+  - 德国-01
+  - 德国-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 罗马尼亚组
+  type: url-test
+  proxies:
+  - 罗马尼亚-01
+  - 罗马尼亚-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 美国组
+  type: url-test
+  proxies:
+  - 美国-01
+  - 美国-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 加拿大组
+  type: url-test
+  proxies:
+  - 加拿大-01
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 爱沙尼亚组
+  type: url-test
+  proxies:
+  - 爱沙尼亚-01
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 意大利组
+  type: url-test
+  proxies:
+  - 意大利-01
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
+- name: 墨西哥组
+  type: url-test
+  proxies:
+  - 墨西哥-01
+  - 墨西哥-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
