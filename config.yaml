@@ -316,7 +316,7 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - AUTO
+  - 全球自动
   - 日本组
   - 香港组
   - 新加坡组
@@ -332,8 +332,8 @@ proxy-groups:
   - 爱沙尼亚组
   - 意大利组
   - 墨西哥组
-  - DIRECT
-- name: AUTO
+  - 国内直连
+- name: 全球自动
   type: url-test
   proxies:
   - 日本-01
@@ -371,7 +371,7 @@ proxy-groups:
 - name: 流媒体
   type: select
   proxies:
-  - AUTO
+  - 全球自动
   - 日本组
   - 香港组
   - 新加坡组
@@ -414,6 +414,10 @@ proxy-groups:
   - 意大利-01
   - 墨西哥-01
   - 墨西哥-02
+- name: 国内直连
+  type: select
+  proxies:
+  - DIRECT
 - name: 日本组
   type: url-test
   proxies:
