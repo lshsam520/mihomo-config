@@ -1,6 +1,6 @@
 # Mihomo config (public version, no WARP/private key)
 # 27 tested nodes (top-2 per country), url-test. CN traffic direct, rest via PROXY.
-# Cloud-tested 2026-12-30; local latency per client. Free public nodes, use at own risk.
+# Cloud-tested 2027-01-01; local latency per client. Free public nodes, use at own risk.
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -84,6 +84,19 @@ rules:
 - RULE-SET,direct,DIRECT
 - RULE-SET,cncidr,DIRECT
 - GEOIP,CN,DIRECT
+- DOMAIN-SUFFIX,netflix.com,流媒体
+- DOMAIN-SUFFIX,nflxvideo.net,流媒体
+- DOMAIN-SUFFIX,nflximg.net,流媒体
+- DOMAIN-SUFFIX,nflxext.com,流媒体
+- DOMAIN-SUFFIX,disneyplus.com,流媒体
+- DOMAIN-SUFFIX,disney-plus.net,流媒体
+- DOMAIN-SUFFIX,dssott.com,流媒体
+- DOMAIN-SUFFIX,bamgrid.com,流媒体
+- DOMAIN-SUFFIX,max.com,流媒体
+- DOMAIN-SUFFIX,hbomax.com,流媒体
+- DOMAIN-SUFFIX,youtube.com,流媒体
+- DOMAIN-SUFFIX,googlevideo.com,流媒体
+- DOMAIN-SUFFIX,ytimg.com,流媒体
 - MATCH,PROXY
 proxies:
 - name: 日本-01
@@ -340,3 +353,34 @@ proxy-groups:
   tolerance: 50
   lazy: true
   expected-status: 204/403
+- name: 流媒体
+  type: select
+  proxies:
+  - AUTO
+  - 日本-01
+  - 日本-02
+  - 香港-01
+  - 香港-02
+  - 新加坡-01
+  - 新加坡-02
+  - 泰国-01
+  - 泰国-02
+  - 越南-01
+  - 越南-02
+  - 印度尼西亚-01
+  - 印度尼西亚-02
+  - 英国-01
+  - 英国-02
+  - 荷兰-01
+  - 荷兰-02
+  - 德国-01
+  - 德国-02
+  - 罗马尼亚-01
+  - 罗马尼亚-02
+  - 美国-01
+  - 美国-02
+  - 加拿大-01
+  - 爱沙尼亚-01
+  - 意大利-01
+  - 墨西哥-01
+  - 墨西哥-02
