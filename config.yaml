@@ -317,6 +317,7 @@ proxy-groups:
   type: select
   proxies:
   - 全球自动
+  - 极速自动
   - 亚太地区
   - 欧美地区
   - 日本组
@@ -370,10 +371,46 @@ proxy-groups:
   tolerance: 50
   lazy: true
   expected-status: 204/403
+- name: 极速自动
+  type: url-test
+  proxies:
+  - 日本-01
+  - 日本-02
+  - 香港-01
+  - 香港-02
+  - 新加坡-01
+  - 新加坡-02
+  - 泰国-01
+  - 泰国-02
+  - 越南-01
+  - 越南-02
+  - 印度尼西亚-01
+  - 印度尼西亚-02
+  - 英国-01
+  - 英国-02
+  - 荷兰-01
+  - 荷兰-02
+  - 德国-01
+  - 德国-02
+  - 罗马尼亚-01
+  - 罗马尼亚-02
+  - 美国-01
+  - 美国-02
+  - 加拿大-01
+  - 爱沙尼亚-01
+  - 意大利-01
+  - 墨西哥-01
+  - 墨西哥-02
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  expected-status: 204/403
 - name: 流媒体
   type: select
   proxies:
   - 全球自动
+  - 极速自动
   - 亚太地区
   - 欧美地区
   - 日本组
