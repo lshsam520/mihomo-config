@@ -52,28 +52,28 @@ rule-providers:
   private:
     type: http
     behavior: domain
-    format: text
+    format: yaml
     interval: 86400
     url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/private.txt
     path: ./ruleset/private.txt
   direct:
     type: http
     behavior: domain
-    format: text
+    format: yaml
     interval: 86400
     url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/direct.txt
     path: ./ruleset/direct.txt
   lancidr:
     type: http
     behavior: ipcidr
-    format: text
+    format: yaml
     interval: 86400
     url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/lancidr.txt
     path: ./ruleset/lancidr.txt
   cncidr:
     type: http
     behavior: ipcidr
-    format: text
+    format: yaml
     interval: 86400
     url: https://cdn.jsdelivr.net/gh/Loyalsoldier/clash-rules@release/cncidr.txt
     path: ./ruleset/cncidr.txt
