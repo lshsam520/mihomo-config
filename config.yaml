@@ -317,6 +317,8 @@ proxy-groups:
   type: select
   proxies:
   - 全球自动
+  - 亚太地区
+  - 欧美地区
   - 日本组
   - 香港组
   - 新加坡组
@@ -372,6 +374,8 @@ proxy-groups:
   type: select
   proxies:
   - 全球自动
+  - 亚太地区
+  - 欧美地区
   - 日本组
   - 香港组
   - 新加坡组
@@ -418,6 +422,27 @@ proxy-groups:
   type: select
   proxies:
   - DIRECT
+- name: 亚太地区
+  type: select
+  proxies:
+  - 日本组
+  - 新加坡组
+  - 香港组
+  - 泰国组
+  - 越南组
+  - 印度尼西亚组
+- name: 欧美地区
+  type: select
+  proxies:
+  - 美国组
+  - 英国组
+  - 德国组
+  - 荷兰组
+  - 加拿大组
+  - 意大利组
+  - 罗马尼亚组
+  - 爱沙尼亚组
+  - 墨西哥组
 - name: 日本组
   type: url-test
   proxies:
