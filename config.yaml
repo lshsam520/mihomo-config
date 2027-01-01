@@ -84,13 +84,27 @@ rule-providers:
     interval: 86400
     url: https://yfamilys.com/rule/ADLite.rule
     path: ./ruleset/antiad.yaml
-  ai:
+  ai-openai:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://yfamilys.com/rule/ai.rule
-    path: ./ruleset/ai.yaml
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OpenAI/OpenAI.yaml
+    path: ./ruleset/ai-openai.yaml
+  ai-claude:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Claude/Claude.yaml
+    path: ./ruleset/ai-claude.yaml
+  ai-gemini:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Gemini/Gemini.yaml
+    path: ./ruleset/ai-gemini.yaml
 rules:
 - RULE-SET,antiad,REJECT
 - DOMAIN-SUFFIX,local,DIRECT
@@ -99,7 +113,27 @@ rules:
 - RULE-SET,direct,DIRECT
 - RULE-SET,cncidr,DIRECT
 - GEOIP,CN,DIRECT
-- RULE-SET,ai,人工智能
+- DOMAIN-SUFFIX,qwen.ai,DIRECT
+- DOMAIN-SUFFIX,qwen.com,DIRECT
+- DOMAIN-SUFFIX,tongyi.com,DIRECT
+- DOMAIN-SUFFIX,tongyi.aliyun.com,DIRECT
+- DOMAIN-SUFFIX,ernie.baidu.com,DIRECT
+- DOMAIN-SUFFIX,wenxin.baidu.com,DIRECT
+- DOMAIN-SUFFIX,deepseek.com,DIRECT
+- DOMAIN-SUFFIX,kimi.com,DIRECT
+- DOMAIN-SUFFIX,moonshot.cn,DIRECT
+- DOMAIN-SUFFIX,bigmodel.cn,DIRECT
+- DOMAIN-SUFFIX,zhipuai.cn,DIRECT
+- DOMAIN-SUFFIX,coze.cn,DIRECT
+- DOMAIN-SUFFIX,doubao.com,DIRECT
+- DOMAIN-SUFFIX,volcengine.com,DIRECT
+- DOMAIN-SUFFIX,siliconflow.cn,DIRECT
+- DOMAIN-SUFFIX,baichuan-ai.com,DIRECT
+- DOMAIN-SUFFIX,minimaxi.com,DIRECT
+- DOMAIN-SUFFIX,stepfun.com,DIRECT
+- RULE-SET,ai-openai,人工智能
+- RULE-SET,ai-claude,人工智能
+- RULE-SET,ai-gemini,人工智能
 - DOMAIN-SUFFIX,netflix.com,流媒体
 - DOMAIN-SUFFIX,nflxvideo.net,流媒体
 - DOMAIN-SUFFIX,nflximg.net,流媒体
